@@ -128,19 +128,8 @@
                             <th>Tempo</th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>2</td>
-                            <td>3</td>
-                            <td>4</td>
-                        </tr>
-                        <tr>
-                            <td>1</td>
-                            <td>2</td>
-                            <td>3</td>
-                            <td>4</td>
-                        </tr>
+                    <tbody id="ListaCiclistas">
+                    </tbody>   
                 </table>
             </div>
         </section>
@@ -151,7 +140,21 @@
         </div>
 <script>
     /* Aqui vem o JavaScript */
+    //  montar uma estrutura de dados para guardar os ciclistas
+    const ciclistas = {
+        1: {"nome": 'C1', "equipa": 'Equipa 1', "tempo": "t1", "percentagem": '92'},
+        2: {"nome": 'C2', "equipa": 'Equipa 2', "tempo": "t2", "percentagem": '72'},
+        3: {"nome": 'C3', "equipa": 'Equipa 3', "tempo": "t3", "percentagem": '60'},
+        4: {"nome": 'C4', "equipa": 'Equipa 4', "tempo": "t4", "percentagem": '50'},
+        5: {"nome": 'C5', "equipa": 'Equipa 5', "tempo": "t5", "percentagem": '40'}
+    };
+
     const navbar = document.getElementById('navbar');
+    // Apanhar o elemento html que tem o id 
+    // ListasCiclistas
+    const ListaCiclistas = document.getElementById('ListaCiclistas');
+    
+    console.log(ListaCiclistas);
 
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
